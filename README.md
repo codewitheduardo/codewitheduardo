@@ -1,77 +1,67 @@
-# 👋 Hi, I'm Eduardo Monzón
+# Eduardo Monzón
 
-I'm an **Information Technology Analyst student at Universidad ORT Uruguay**, based in Montevideo, with a strong interest in **backend and full-stack development**.
+**Software developer in Montevideo, Uruguay. Backend first, comfortable across the full stack.**
 
-I enjoy building applications with clear business rules, maintainable architecture, and well-defined responsibilities. My current work focuses mainly on **REST APIs, web applications, databases, authentication, software design patterns, and third-party integrations**.
+[Portfolio](https://eduardomonzon.dev/en) &nbsp;|&nbsp; [CV](https://eduardomonzon.dev/cv/eduardo-monzon-cv-en.pdf) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/xeriousuy/) &nbsp;|&nbsp; [Email](mailto:xeriousuy@gmail.com)
 
-I'm currently looking for my first professional opportunity in technology, where I can contribute, keep learning, and grow as a software developer.
+I co-founded RouteEV, an electric car trip planner in production, where I look after the servers, releases and incidents. I'm also studying for an Information Technology Analyst degree at Universidad ORT Uruguay, where I lead a team of three on our capstone project.
 
----
+**I'm looking for my first role on a development team, in backend or full stack.**
 
-## 🚀 What I'm working on
+## Projects
 
-- Building academic and personal full-stack projects
-- Improving my skills in backend development and API design
-- Applying clean architecture principles and design patterns
-- Strengthening my knowledge of SQL and NoSQL databases
-- Learning new technologies according to each project's needs
+### [RouteEV](https://routeev.uy)
 
----
+Will your electric car make the trip, and where should you charge? RouteEV works it out on Uruguay's real road network, with more than 300 charging stations.
 
-## 🛠️ Tech Stack
+[![RouteEV planning a trip from Montevideo to Rivera](assets/routeev.webp)](https://routeev.uy)
 
-### Languages
+I moved the backend from Railway to Oracle Cloud, integrated the Valhalla routing engine, and built accounts, charger reviews and much of the web app. Some of that work in production:
 
-`C#` `Java` `JavaScript` `SQL` `HTML5` `CSS3`
+- **Random 502 errors.** The API closed idle connections after 5 seconds while the proxy kept reusing them for up to 2 minutes. I set the timeouts so the side that reuses a connection always lets go first.
+- **Slow trip planning.** One distance lookup took 4 to 7 seconds. I replaced it with a precomputed table and compared 20 trips against the old method to confirm the plans held up.
+- **Automatic releases.** Each version now ships once tests pass, and rolls back if it does not respond.
 
-### Backend
+`Python` `FastAPI` `PostgreSQL` `Valhalla` `React` `TypeScript` `Docker` `Oracle Cloud`
 
-`.NET` `ASP.NET Core` `Spring Boot` `Node.js` `Express` `REST APIs` `JWT`
+[Read the case study](https://eduardomonzon.dev/en/projects/routeev) &nbsp;|&nbsp; [Web app code](https://github.com/routeev/routeev-frontend)
 
-### Frontend
+### [TuneOne](https://tuneone.net)
 
-`React` `Redux Toolkit` `Bootstrap` `Tailwind CSS`
+Guided guitar practice with verified chords. A worker recognizes the chords in a video, and an editor corrects them before they are published. It is our degree capstone project, still in progress.
 
-### Databases
+I plan the work, review it and merge it. I also handled the Azure deployment and moved the system from RabbitMQ to Azure Storage queues, so the worker costs nothing while idle.
 
-`SQL Server` `MongoDB` `SQLite`
+`C#` `ASP.NET Core` `Entity Framework Core` `SQL Server` `Python` `Ionic React` `Azure`
 
-### Tools and Practices
+### [Cook Book](https://frontend-obl-fs-mar26.vercel.app)
 
-`Git` `GitHub` `Postman` `Swagger` `JUnit` `Jest` `UML` `Scrum` `Clean Architecture` `Design Patterns`
+A recipe platform where chefs publish and readers explore, comment and get ideas from an AI generator. I built all of it, from the database to the screen.
 
----
+`Node.js` `Express` `MongoDB` `React` `Redux Toolkit` `Tailwind CSS`
 
-## 📌 Featured Projects
+[API code](https://github.com/codewitheduardo/API-Obl_FS_mar26) &nbsp;|&nbsp; [Web app code](https://github.com/codewitheduardo/SPA-Obl_FS_mar26)
 
-### 🍳 [CookBook SPA](https://github.com/codewitheduardo/SPA-Obl_FS_mar26)
+### [MalaPATA](https://github.com/codewitheduardo/DA-2026Marzo-Grupo5-329407-306071)
 
-React Single Page Application for managing recipes, exploring TheMealDB, saving favorites, posting comments, and generating recipes with AI. Includes Redux Toolkit, JWT authentication, role-based access, and responsive design.
+A horse racing betting system built in a pair. Races and dividends update live through Server-Sent Events, and the logic uses the State, Observer, Command, Facade and Strategy patterns.
 
-### 🔌 [CookBook REST API](https://github.com/codewitheduardo/API-Obl_FS_mar26)
+`Java 21` `Spring Boot`
 
-REST API built with Node.js, Express, and MongoDB for managing users, recipes, categories, comments, and favorites. Includes JWT authentication, Google Login, Cloudinary, TheMealDB, and AI-powered recipe generation.
+## Tech I work with
 
-### 🏇 [MalaPATA](https://github.com/codewitheduardo/DA-2026Marzo-Grupo5-329407-306071)
+| Area | Technologies |
+| --- | --- |
+| **Backend** | C#, ASP.NET Core, Entity Framework Core, Node.js, Express, Python, FastAPI, Java, Spring Boot |
+| **Frontend** | React, TypeScript, JavaScript, Redux Toolkit, Ionic, Tailwind CSS |
+| **Databases** | SQL Server, PostgreSQL, MongoDB |
+| **Cloud and tools** | Docker, GitHub Actions, Azure, Oracle Cloud, Vercel, SonarQube, Jira |
+| **Testing** | xUnit, Testcontainers, pytest, Vitest |
 
-Horse racing betting web system built with Java and Spring Boot, featuring administrator and player roles, race management, dividends, and real-time updates through Server-Sent Events. Implements State, Observer, Command, Facade, and Strategy patterns.
+I use Claude Code as a development tool: I define the requirements, then review and test what it produces.
 
----
+## Get in touch
 
-## 🎯 Professional Interests
+Have an opening, or want to ask how I solved something? Write to me at [xeriousuy@gmail.com](mailto:xeriousuy@gmail.com).
 
-I'm especially interested in:
-
-- Backend and full-stack development
-- REST API design and integration
-- Object-oriented design and software architecture
-- Business logic and domain modeling
-- Relational and NoSQL databases
-- Maintainable, testable, and well-documented software
-
----
-
-## 📫 Contact
-
-- **LinkedIn:** [linkedin.com/in/xeriousuy](https://www.linkedin.com/in/xeriousuy/)
-- **Email:** [xeriousuy@gmail.com](mailto:xeriousuy@gmail.com)
+*¿Preferís leerlo en español? Está todo en [eduardomonzon.dev](https://eduardomonzon.dev/es).*
