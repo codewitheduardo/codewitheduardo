@@ -2,7 +2,12 @@
 
 **Software developer in Montevideo, Uruguay. Backend first, comfortable across the full stack.**
 
-[Portfolio](https://eduardomonzon.dev/en) &nbsp;|&nbsp; [CV](https://eduardomonzon.dev/cv/eduardo-monzon-cv-en.pdf) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/xeriousuy/) &nbsp;|&nbsp; [Email](mailto:xeriousuy@gmail.com)
+<p>
+<a href="https://eduardomonzon.dev/en"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
+<a href="https://eduardomonzon.dev/cv/eduardo-monzon-cv-en.pdf"><img src="assets/badges/cv.svg" alt="Download CV"></a>
+<a href="https://www.linkedin.com/in/xeriousuy/"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:xeriousuy@gmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
+</p>
 
 I co-founded RouteEV, an electric car trip planner in production, where I look after the servers, releases and incidents. I'm also studying for an Information Technology Analyst degree at Universidad ORT Uruguay, where I lead a team of three on our capstone project.
 
@@ -10,7 +15,7 @@ I co-founded RouteEV, an electric car trip planner in production, where I look a
 
 ## Projects
 
-### [RouteEV](https://routeev.uy)
+### <img src="assets/logos/routeev.png" width="26" height="26" align="top" alt=""> [RouteEV](https://routeev.uy)
 
 Will your electric car make the trip, and where should you charge? RouteEV works it out on Uruguay's real road network, with more than 300 charging stations.
 
@@ -22,41 +27,115 @@ I moved the backend from Railway to Oracle Cloud, integrated the Valhalla routin
 - **Slow trip planning.** One distance lookup took 4 to 7 seconds. I replaced it with a precomputed table and compared 20 trips against the old method to confirm the plans held up.
 - **Automatic releases.** Each version now ships once tests pass, and rolls back if it does not respond.
 
-`Python` `FastAPI` `PostgreSQL` `Valhalla` `React` `TypeScript` `Docker` `Oracle Cloud`
+<p>
+<img src="assets/badges/python.svg" alt="Python">
+<img src="assets/badges/fastapi.svg" alt="FastAPI">
+<img src="assets/badges/postgresql.svg" alt="PostgreSQL">
+<img src="assets/badges/react.svg" alt="React">
+<img src="assets/badges/typescript.svg" alt="TypeScript">
+<img src="assets/badges/docker.svg" alt="Docker">
+<img src="assets/badges/oracle-cloud.svg" alt="Oracle Cloud">
+</p>
 
 [Read the case study](https://eduardomonzon.dev/en/projects/routeev) &nbsp;|&nbsp; [Web app code](https://github.com/routeev/routeev-frontend)
 
-### [TuneOne](https://tuneone.net)
+### <img src="assets/logos/tuneone.svg" width="26" height="26" align="top" alt=""> [TuneOne](https://tuneone.net)
 
 Guided guitar practice with verified chords. A worker recognizes the chords in a video, and an editor corrects them before they are published. It is our degree capstone project, still in progress.
 
 I plan the work, review it and merge it. I also handled the Azure deployment and moved the system from RabbitMQ to Azure Storage queues, so the worker costs nothing while idle.
 
-`C#` `ASP.NET Core` `Entity Framework Core` `SQL Server` `Python` `Ionic React` `Azure`
+<p>
+<img src="assets/badges/csharp.svg" alt="C#">
+<img src="assets/badges/aspnet-core.svg" alt="ASP.NET Core">
+<img src="assets/badges/sql-server.svg" alt="SQL Server">
+<img src="assets/badges/python.svg" alt="Python">
+<img src="assets/badges/ionic.svg" alt="Ionic">
+<img src="assets/badges/react.svg" alt="React">
+<img src="assets/badges/azure.svg" alt="Azure">
+</p>
 
-### [Cook Book](https://frontend-obl-fs-mar26.vercel.app)
+### <img src="assets/logos/cookbook.svg" width="26" height="26" align="top" alt=""> [Cook Book](https://frontend-obl-fs-mar26.vercel.app)
 
 A recipe platform where chefs publish and readers explore, comment and get ideas from an AI generator. I built all of it, from the database to the screen.
 
-`Node.js` `Express` `MongoDB` `React` `Redux Toolkit` `Tailwind CSS`
+<p>
+<img src="assets/badges/nodejs.svg" alt="Node.js">
+<img src="assets/badges/express.svg" alt="Express">
+<img src="assets/badges/mongodb.svg" alt="MongoDB">
+<img src="assets/badges/react.svg" alt="React">
+<img src="assets/badges/redux.svg" alt="Redux Toolkit">
+<img src="assets/badges/tailwind.svg" alt="Tailwind CSS">
+</p>
 
 [API code](https://github.com/codewitheduardo/API-Obl_FS_mar26) &nbsp;|&nbsp; [Web app code](https://github.com/codewitheduardo/SPA-Obl_FS_mar26)
 
-### [MalaPATA](https://github.com/codewitheduardo/DA-2026Marzo-Grupo5-329407-306071)
+### <img src="assets/logos/malapata.png" width="26" height="26" align="top" alt=""> [MalaPATA](https://github.com/codewitheduardo/DA-2026Marzo-Grupo5-329407-306071)
 
 A horse racing betting system built in a pair. Races and dividends update live through Server-Sent Events, and the logic uses the State, Observer, Command, Facade and Strategy patterns.
 
-`Java 21` `Spring Boot`
+<p>
+<img src="assets/badges/java.svg" alt="Java">
+<img src="assets/badges/spring-boot.svg" alt="Spring Boot">
+</p>
 
 ## Tech I work with
 
-| Area | Technologies |
-| --- | --- |
-| **Backend** | C#, ASP.NET Core, Entity Framework Core, Node.js, Express, Python, FastAPI, Java, Spring Boot |
-| **Frontend** | React, TypeScript, JavaScript, Redux Toolkit, Ionic, Tailwind CSS |
-| **Databases** | SQL Server, PostgreSQL, MongoDB |
-| **Cloud and tools** | Docker, GitHub Actions, Azure, Oracle Cloud, Vercel, SonarQube, Jira |
-| **Testing** | xUnit, Testcontainers, pytest, Vitest |
+**Backend**
+
+<p>
+<img src="assets/badges/csharp.svg" alt="C#">
+<img src="assets/badges/aspnet-core.svg" alt="ASP.NET Core">
+<img src="assets/badges/ef-core.svg" alt="Entity Framework Core">
+<img src="assets/badges/nodejs.svg" alt="Node.js">
+<img src="assets/badges/express.svg" alt="Express">
+<img src="assets/badges/python.svg" alt="Python">
+<img src="assets/badges/fastapi.svg" alt="FastAPI">
+<img src="assets/badges/java.svg" alt="Java">
+<img src="assets/badges/spring-boot.svg" alt="Spring Boot">
+</p>
+
+**Frontend**
+
+<p>
+<img src="assets/badges/react.svg" alt="React">
+<img src="assets/badges/typescript.svg" alt="TypeScript">
+<img src="assets/badges/javascript.svg" alt="JavaScript">
+<img src="assets/badges/redux.svg" alt="Redux Toolkit">
+<img src="assets/badges/ionic.svg" alt="Ionic">
+<img src="assets/badges/tailwind.svg" alt="Tailwind CSS">
+</p>
+
+**Databases**
+
+<p>
+<img src="assets/badges/sql-server.svg" alt="SQL Server">
+<img src="assets/badges/postgresql.svg" alt="PostgreSQL">
+<img src="assets/badges/mongodb.svg" alt="MongoDB">
+</p>
+
+**Cloud and tools**
+
+<p>
+<img src="assets/badges/docker.svg" alt="Docker">
+<img src="assets/badges/github-actions.svg" alt="GitHub Actions">
+<img src="assets/badges/azure.svg" alt="Azure">
+<img src="assets/badges/oracle-cloud.svg" alt="Oracle Cloud">
+<img src="assets/badges/vercel.svg" alt="Vercel">
+<img src="assets/badges/git.svg" alt="Git">
+<img src="assets/badges/jira.svg" alt="Jira">
+<img src="assets/badges/sonarqube.svg" alt="SonarQube">
+<img src="assets/badges/postman.svg" alt="Postman">
+</p>
+
+**Testing**
+
+<p>
+<img src="assets/badges/pytest.svg" alt="pytest">
+<img src="assets/badges/vitest.svg" alt="Vitest">
+<img src="assets/badges/xunit.svg" alt="xUnit">
+<img src="assets/badges/testcontainers.svg" alt="Testcontainers">
+</p>
 
 I use Claude Code as a development tool: I define the requirements, then review and test what it produces.
 
