@@ -55,9 +55,9 @@ I plan the work, review it and merge it. I also handled the Azure deployment and
 <img src="assets/badges/azure.svg" alt="Azure">
 </p>
 
-### <img src="assets/logos/cookbook.svg" width="26" height="26" align="top" alt=""> [Cook Book](https://frontend-obl-fs-mar26.vercel.app)
+### <img src="assets/logos/lamesada.svg" width="26" height="26" align="top" alt=""> [La Mesada](https://lamesada.vercel.app)
 
-A recipe platform where chefs publish and readers explore, comment and get ideas from an AI generator. I built all of it, from the database to the screen.
+Pick what you have at home and it tells you which recipes you can cook and what is missing. Chefs publish, readers comment, and an AI generator suggests ideas. I built all of it, from the database to the screen, as a university project formerly called Cook Book.
 
 <p>
 <img src="assets/badges/nodejs.svg" alt="Node.js">
