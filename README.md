@@ -120,6 +120,7 @@ A horse racing betting system built in a pair. Races and dividends update live t
 <img src="assets/badges/docker.svg" alt="Docker">
 <img src="assets/badges/github-actions.svg" alt="GitHub Actions">
 <img src="assets/badges/azure.svg" alt="Azure">
+<img src="assets/badges/aws.svg" alt="AWS">
 <img src="assets/badges/oracle-cloud.svg" alt="Oracle Cloud">
 <img src="assets/badges/vercel.svg" alt="Vercel">
 <img src="assets/badges/git.svg" alt="Git">
